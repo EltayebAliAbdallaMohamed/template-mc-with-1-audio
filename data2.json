@@ -1,0 +1,35 @@
+{
+  "audioFile": "Q3eSE_LS0_U02_02_Listening_ActivityA.mp3",
+  "questions": [
+    {
+      "stem": "According to the audio, what problem does Mary have with checking email?",
+      "answer": "online",
+      "distractors": ["campus"]
+    },
+    {
+      "stem": "What skill is Mary trying to develop?",
+      "answer": "skill",
+      "distractors": ["foreign"]
+    },
+    {
+      "stem": "What is Ali unable to do with email attachments?",
+      "answer": "download",
+      "distractors": ["professor"]
+    },
+    {
+      "stem": "What subject do Mary and Tom have together?",
+      "answer": "professor",
+      "distractors": ["special"]
+    },
+    {
+      "stem": "How big is the university mentioned in the audio?",
+      "answer": "campus",
+      "distractors": ["online"]
+    },
+    {
+      "stem": "What type of language is Korean for David?",
+      "answer": "foreign",
+      "distractors": ["skill"]
+    }
+  ]
+}
